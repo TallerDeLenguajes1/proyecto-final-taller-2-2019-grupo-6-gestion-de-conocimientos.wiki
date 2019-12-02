@@ -2,14 +2,14 @@
 
 ***
 
-#Como crear un nuevo usuario
+# Como crear un nuevo usuario
+
 Hacemos click en el botón que dice registrarse 
 
-![](https://imgur.com/7syHtqQ)
+
 
 Nos llevara a esta ventana donde completaremos nuestros datos 
 
-![](https://imgur.com/OTW63Ag)
 
 
 ***
