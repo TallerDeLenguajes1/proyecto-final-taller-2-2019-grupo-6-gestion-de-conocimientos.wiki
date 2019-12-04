@@ -1,8 +1,14 @@
 # Diagramas
 
+## UML
+
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-grupo-6-gestion-de-conocimientos/blob/Desarrollo/img/UML.png)
 
+## Esquema relacional
+
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-grupo-6-gestion-de-conocimientos/blob/Desarrollo/img/EsquemaRelacional.png)
+
+## Entidad Relación
 
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-grupo-6-gestion-de-conocimientos/blob/Desarrollo/img/Entidad-Relacion.png)
 
