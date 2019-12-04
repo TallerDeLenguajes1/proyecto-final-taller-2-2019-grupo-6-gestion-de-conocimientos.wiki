@@ -2,7 +2,7 @@
 
 ## Paso 1
 
-Ubicar el archivo "backup_GestionDeConocimiento.dacpac" en la carpeta del proyecto.
+Ubicar el archivo "backup_GestionDeConocimiento.dacpac" en la carpeta del proyecto. O bien descargar desde este [link](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-grupo-6-gestion-de-conocimientos/blob/master/backup_GestionDeConocimiento.dacpac)
 
 ![](https://github.com/TallerDeLenguajes1/proyecto-final-taller-2-2019-grupo-6-gestion-de-conocimientos/blob/master/img/guiaBackup_0.png)
 
