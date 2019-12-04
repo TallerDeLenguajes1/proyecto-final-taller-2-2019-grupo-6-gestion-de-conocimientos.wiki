@@ -23,3 +23,4 @@ Para el diseño [MaterialDesignInXamlToolkit](https://github.com/MaterialDesignI
 
 y para los logs [Nlog](https://nlog-project.org)
 
+Servidor utilizado [SQLServer](https://www.microsoft.com/en-us/sql-server/sql-server-downloads)
